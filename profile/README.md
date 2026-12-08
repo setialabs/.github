@@ -1,4 +1,8 @@
-![SetiaLabs](https://raw.githubusercontent.com/setialabs/brand/main/logo/master/setialabs-horizontal.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/setialabs/brand/main/logo/master/setialabs-horizontal-reversed.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/setialabs/brand/main/logo/master/setialabs-horizontal.svg">
+  <img src="https://raw.githubusercontent.com/setialabs/brand/main/logo/master/setialabs-horizontal.svg" alt="SetiaLabs" height="64">
+</picture>
 
 **Software you can count on. By Don Setiawan.**
 
