@@ -13,6 +13,11 @@ build dependable software.
 name: software that stays clear, calm and practical, so the people relying on it can focus on their own  
 work.
 
+## Read the blog
+
+Posts live in the [blogs](https://github.com/setialabs/blogs) repository, and are also published on
+Substack at [setialabs.substack.com](https://setialabs.substack.com/).
+
 ## Get in touch
 
 Questions and ideas are welcome in [Discussions](https://github.com/setialabs/community/discussions),
