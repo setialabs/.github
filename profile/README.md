@@ -1,0 +1,15 @@
+![SetiaLabs](https://raw.githubusercontent.com/setialabs/brand/main/logo/master/setialabs-horizontal.svg)
+
+**Software you can count on. By Don Setiawan.**
+
+I'm Don, a research software engineer and co-founder of BitBarrel. SetiaLabs is where I share how to  
+build dependable software.
+
+*Setia* means "loyal" in Indonesian, and *Setiawan* means "a loyal person." That is the idea behind the  
+name: software that stays clear, calm and practical, so the people relying on it can focus on their own  
+work.
+
+## Get in touch
+
+Questions and ideas are welcome in [Discussions](https://github.com/setialabs/community/discussions),
+or by email at [hello@setialabs.dev](mailto:hello@setialabs.dev).
