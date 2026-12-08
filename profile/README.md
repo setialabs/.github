@@ -17,4 +17,4 @@ work.
 
 Questions and ideas are welcome in [Discussions](https://github.com/setialabs/community/discussions),
 or by email at [hello@setialabs.dev](mailto:hello@setialabs.dev). Everyone taking part is expected to
-follow the [code of conduct](https://github.com/setialabs/community/blob/main/CODE_OF_CONDUCT.md).
+follow the [code of conduct](https://github.com/setialabs/.github/blob/main/CODE_OF_CONDUCT.md).
